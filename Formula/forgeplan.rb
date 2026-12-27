@@ -1,25 +1,25 @@
 class Forgeplan < Formula
   desc "CLI for Forgeplan — forge your plan from idea to implementation"
   homepage "https://github.com/ForgePlan/forgeplan"
-  version "0.39.3"
+  version "0.39.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.3/forgeplan-aarch64-apple-darwin.tar.xz"
-      sha256 "8b5c2c3c85095a606d4b56da8e8c50d3c6116dec3bca385c45148d713a9b1712"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.4/forgeplan-aarch64-apple-darwin.tar.xz"
+      sha256 "73e0bfef38ef45e2eef0c4b1071212cf7dd9d60f5b82f2a15c2d19fc336d1a30"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.3/forgeplan-x86_64-apple-darwin.tar.xz"
-      sha256 "2498c40e1f3d2a0e59aff651ea81ecdd49d2b884e88d42a0e983fe68bcacd402"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.4/forgeplan-x86_64-apple-darwin.tar.xz"
+      sha256 "51a0424bc89de0c328c8ee7d261abf925c8e4ff9557d912fe6920444e2bf29e1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.3/forgeplan-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7463e377dc7de87d03064ab142313d181e5dd68a08833ef5d83e0f81aec18289"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.4/forgeplan-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "2a5d2a93ed37b15227a1ddf9db6cf22449e4d891eb9af452c1312a56066c5cee"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.3/forgeplan-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "23aa64e6616b76633bdc11f4137f558e1a1b93fe69faae56b098e3cbd949ca9d"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.4/forgeplan-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a8eb54669bb340578b69d9e1172affd076c93d7f9f052e754b8a88400710da39"
     end
   end
   license "MIT"
