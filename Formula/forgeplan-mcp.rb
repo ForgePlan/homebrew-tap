@@ -1,25 +1,25 @@
 class ForgeplanMcp < Formula
   desc "MCP server for Forgeplan — expose artifact tools via Model Context Protocol"
   homepage "https://github.com/ForgePlan/forgeplan"
-  version "0.39.5"
+  version "0.39.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.5/forgeplan-mcp-aarch64-apple-darwin.tar.xz"
-      sha256 "2a1d25e3d6e0c5e257e8389137f4126eef881422c9a9fc74dc557587dec5d634"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.6/forgeplan-mcp-aarch64-apple-darwin.tar.xz"
+      sha256 "5bb64dd756d25ab08a4099621c8d1bcb4b0ed2c591c1f3db442af0657ac3e67d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.5/forgeplan-mcp-x86_64-apple-darwin.tar.xz"
-      sha256 "e74a57c4208ae644d479987941610c97ecdf38212fd6bb775273d4175678ca28"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.6/forgeplan-mcp-x86_64-apple-darwin.tar.xz"
+      sha256 "7406b4f2005fb95dc707f73690825658bff3eadd12a66f9dbcbe4d1b6d889cda"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.5/forgeplan-mcp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "afdd94f68a1921693abcdfdde471a83db4a798b45a7082f852f06adcb1582077"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.6/forgeplan-mcp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "60fbefca7cf4096cc5474bab18c802df21ebb193d17587fd2b633b8d7dc1905c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.5/forgeplan-mcp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "39739a41fc766cd0419b1eda6e65340bf014eb2852dd34fe07750bc6f8609668"
+      url "https://github.com/ForgePlan/forgeplan/releases/download/v0.39.6/forgeplan-mcp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "567a211a36b43e6c87556249691ee14031a8b17c1a00e7a230e55fa8df64f28a"
     end
   end
   license "MIT"
